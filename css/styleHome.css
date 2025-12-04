@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    margin-left: 200px;
+    margin-right: 200px;
+    background-color: #2c2c54;
+}
+
+.menu {
+    background-color: #030428;
+    border-radius: 10px;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+header {
+    background-color: #080943;
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    color: aliceblue;
+}
+
+
+/* Sección Hero */
+.hero-section {
+    background-color: #080943!important;
+}
+
+.hero-section .lead{
+    color: #fefefe!important;
+}
+
+ .intro p{
+    color: #f2f3f3;
+}
+
+#historia{
+    background-color: #080943;
+}
+
+#parrafo{
+    color: #080943;
+}
+
+
+/* Placeholder para la imagen grande en la sección Hero */
+.big-image-placeholder {
+   width: 100%;
+    max-width: 400px;
+    height: 250px;
+    background-image: url('../assets/images/cortadora\ laser\ moderna.jpg'); 
+    background-color: #f8f9fa;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+/* Estilo para los iconos de los valores */
+.icon-large {
+    font-size: 2.5rem;
+    color: #A0BAD6 !important; /* Un color de acento */
+}
+
+/* Carrusel/Galería */
+.gallery-placeholder-box {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    background-color: #ced4da; /* Gris claro */
+    border-radius: 8px;
+}
+
+/* Asegurar que los controles del carrusel se vean bien */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(100%); /* Hace que los iconos de flecha sean blancos en un fondo oscuro */
+}
+
+/* Limita la altura del carrusel y centra la imagen (Contenedor) */
+.carousel-inner {
+    max-height: 500px;
+    overflow: hidden;
+    border-radius: 8px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+}
+
+/* Aplica la altura fija y el object-fit a la etiqueta de imagen */
+.carousel-img {
+    height: 500px; /* **Debe coincidir con el max-height de .carousel-inner** */
+    width: 100%; /* Asegura que la imagen ocupe todo el ancho disponible */
+    object-fit: cover; 
+}
+
+/* Nuestra Historia: Diseño de imagen circular/irregular */
+.image-story-group {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-graphic {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    /* Simular la forma irregular */
+    background-color: #dee2e6; /* Fondo de la forma irregular */
+    border-radius: 50%; /* Empezamos con un círculo */
+    transform: rotate(15deg) scale(1.1); /* Ligeras transformaciones para simular la forma irregular */
+    opacity: 0.8;
+}
+
+.small-image-placeholder {
+    position: relative; /* Para que quede encima del circle-graphic */
+    width: 180px;
+    height: 120px;
+    background-color: #adb5bd; /* Gris medio */
+    border-radius: 8px;
+    z-index: 10;
+}
+
+/* Footer: Estilo de los iconos sociales */
+.social-icons a {
+    font-size: 1.25rem;
+}
+
+.social-icons a:hover{
+    color: #8DB291;
+}
+
+/* Placeholder para la imagen grande en la sección Hero */
+.big-image-placeholder {
+    width: 100%;
+    max-width: 400px; /* Tamaño máximo similar a la imagen */
+    height: 250px;
+    background-color: #ced4da; /* Gris claro */
+    border-radius: 8px;
+    /* Simular el contorno sutil de la imagen en la maqueta */
+    border: 1px solid #dee2e6;
+}
+
+
+/* Carrusel/Galería */
+.gallery-placeholder-box {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    background-color: #ced4da; /* Gris claro */
+    border-radius: 8px;
+}
+
+/* Asegurar que los controles del carrusel se vean bien */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(100%); /* Hace que los iconos de flecha sean blancos en un fondo oscuro */
+}
+
+/* Nuestra Historia: Diseño de imagen circular/irregular */
+.image-story-group {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-graphic {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    /* Simular la forma irregular */
+    background-color: #dee2e6; /* Fondo de la forma irregular */
+    border-radius: 50%; /* Empezamos con un círculo */
+    transform: rotate(15deg) scale(1.1); /* Ligeras transformaciones para simular la forma irregular */
+    opacity: 0.8;
+}
+
+.btn{
+    background-color: #080943;
+}
+
+/* Sección de Valores: Estilo para las tarjetas interiores */
+.row.g-4 .col .p-3 {
+    background-color: #9CA669;
+    border-radius: 12px; /* Añadir un radio de borde para un estilo tipo tarjeta */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Pequeña sombra para dar profundidad */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Aplicar una transición para un efecto sutil al pasar el ratón */
+}
+
+#parrafo{
+    color: #ced4da !important;
+}
+
+.row.g-4 .col .p-3:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+.circle-graphic {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #dee2e6;
+    border-radius: 50%;
+    transform: rotate(15deg) scale(1.1);
+    opacity: 0.8;
+}
+
+.story-image {
+    position: relative; 
+    width: 250px; /* Ancho deseado de la imagen */
+    height: 250px; /* Altura deseada de la imagen */
+    z-index: 10;
+    object-fit: cover; /* Ajusta la imagen sin distorsionarla para cubrir el área */
+    border-radius: 50%;
+}
+

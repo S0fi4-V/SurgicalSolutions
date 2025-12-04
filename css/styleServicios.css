@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    margin-left: 200px;
+    margin-right: 200px;
+    background-color: #2c2c54;
+}
+
+.menu {
+    background-color: #030428;
+    border-radius: 10px;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+header {
+    background-color: #080943;
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    color: aliceblue;
+}
+
+.sobre {
+    margin-top: 100px;
+}
+
+
+/* --- CONTENEDOR PRINCIPAL (Opcional, para centrar todo) --- */
+.main-container {
+    max-width: 900px;
+    /* Ancho máximo para que no se estire demasiado en pantallas grandes */
+    margin: 0 auto;
+}
+
+/* --- LA TARJETA DIVIDIDA (LA ESTRUCTURA CLAVE) --- */
+.split-card {
+    display: flex;
+    /* Activa Flexbox para poner elementos lado a lado */
+    height: 300px;
+    /* Altura fija para asegurar el aspecto rectangular de la imagen */
+    border-radius: 20px;
+    /* Bordes redondeados generales */
+    overflow: hidden;
+    /* CRUCIAL: Recorta el contenido que se salga de los bordes redondeados */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    /* Sombra suave */
+    margin-bottom: 60px;
+    /* Espacio grande entre una sección y otra, como en la foto */
+    background-color: #fff;
+    /* Fondo de seguridad */
+}
+
+/* --- LADO IZQUIERDO: EL TEXTO --- */
+.card-text {
+    flex: 1;
+    /* Ocupa el 50% del espacio disponible (1 parte de 2) */
+    background-color: #8da7c0;
+    /* El color azul grisáceo de tu imagen */
+
+    /* Centrado perfecto con Flexbox */
+    display: flex;
+    justify-content: center;
+    /* Centrado horizontal */
+    align-items: center;
+    /* Centrado vertical */
+    padding: 20px;
+}
+
+.card-text h3 {
+    color: #080943;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+/* --- LADO DERECHO: LA IMAGEN --- */
+.card-image {
+    flex: 1;
+    /* Ocupa el otro 50% del espacio */
+    position: relative;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    /* PROPIEDAD MÁGICA: 'cover' hace que la imagen llene todo el espacio 
+               sin deformarse, recortando lo que sobre. */
+    object-fit: cover;
+    display: block;
+    /* Elimina espacios extraños debajo de la imagen */
+}
+
+.tecnicas-section {
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.promo-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 40px;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.promo-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    position: relative;
+    height: 200px;
+}
+
+.product-img {
+    max-height: 80%;
+    width: auto;
+    position: relative;
+    right: 0;
+    bottom: -15px;
+    z-index: 1;
+}
+
+.titulo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    margin: 0;
+}
+
+.subtitulo {
+    font-size: 14px;
+    color: #666;
+    margin: 0 0 15px 0;
+}
+
+.card-verde {
+    background-color: #F1F4FB;
+}
+
+.card-naranja {
+    background-color: #F1F4FB;
+}
+
+.cortes{
+    background-color: #8da7c0;
+}

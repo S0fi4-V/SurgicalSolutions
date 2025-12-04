@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    margin-left: 200px;
+    margin-right: 200px;
+    background-color: #2c2c54;
+}
+
+.menu {
+    background-color: #030428;
+    border-radius: 10px;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+header {
+
+    background-color: #080943;
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    color: aliceblue;
+}
+
+body {
+    background-color:white; /* Color de fondo gris muy claro */
+}
+
+#titulo{
+    background-color: #080943;
+}
+
+/* Estilo para el contenedor de información de contacto (Columna Derecha) */
+.contact-info-box {
+    /* Fondo ligeramente gris claro, similar a la maqueta */
+    background-color: #8e9180; 
+    border: 1px solid #e9ecef;
+}
+
+/* Estilo para los iconos sociales en la columna de contacto */
+.icon-social {
+    font-size: 1.5rem;
+    /* Usar un color más oscuro para que resalte sobre el fondo claro */
+    color: #303c32!important; 
+    transition: color 0.3s;
+}
+
+.icon-social:hover {
+    color: #9CA669!important;
+}
+
+/* Placeholder para el Mapa (Parte inferior de la maqueta) */
+
+
+/* Estilos para la imagen del mapa */
+.map-image {
+    width: 100%; /* Asegura que ocupe todo el ancho de su contenedor */
+    height: 800px; /* Altura fija para mantener la proporción de la maqueta */
+    object-fit: cover; /* Recorta la imagen si es necesario, pero evita la distorsión */
+    display: block; /* Asegura el comportamiento de bloque */
+    border-radius: 8px; /* Opcional: para darle esquinas redondeadas */
+}
+
+/*
+.map-placeholder {
+    width: 100%;
+    height: 400px; 
+    background-color: #ced4da; 
+    background-image: url(...);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+*/
+
+/* Asegurar que los inputs del formulario sean grandes */
+.form-control-lg {
+    border-radius: 5px; /* Opcional: para que se vean más cuadrados como en algunas maquetas */
+    background-color: #d5e9e0;
+}
+
+/* Eliminar la visibilidad de los labels si usas 'visually-hidden' */
+.form-label.visually-hidden {
+    display: none;
+}
+
+.btn{
+    background-color: #080943   ;
+}
